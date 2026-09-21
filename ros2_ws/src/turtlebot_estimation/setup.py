@@ -13,10 +13,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='stefan_linux',
-    maintainer_email='stefan_linux@todo.todo',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    maintainer='Stefan',
+    maintainer_email='stefan@example.com', # Kannst du optional anpassen
+    description='Zustandsschätzung für den TurtleBot4 (KF, EKF, PF)',
+    license='Apache-2.0',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'kalman_filter_node = turtlebot_estimation.kalman_filter_node:main'
         ],
     },
 )
